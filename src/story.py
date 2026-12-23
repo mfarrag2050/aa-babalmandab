@@ -30,4 +30,4 @@ def make(L):
     wx=lambda lo,la:dict(zip('xy',P(w,lo,la)));labels+=[dict(t=lb['ws'],**wx(30.5,33.2),h=1,k='hot',up=26,s=[6],p=3),dict(t=lb['wc'],**wx(17,-36),h=1,k='hot blue',up=26,s=[6],p=3),dict(t=lb['wb'],**wx(43.3,12.6),h=1,up=30,s=[6],p=2),dict(t=lb['wa'],**wx(62,15),h=1,up=24,s=[6],p=1),dict(t=lb['we'],**wx(3.6,52.2),h=1,up=24,s=[6],p=1)]
     CT=[C0,C0,C0,C2,C3,C4];items=[dict(l=l,fl=f(day(i)),ctl=CT[i],b=f'<b class="n">{m[1]:,}</b> {L["permonth"]}<p>{n}</p>') for i,(m,(l,n)) in enumerate(zip(MONTHS,L['months']))]
     return dict(regions=[r,w],paths=paths,coasts=C,poses=poses,labels=labels,x=dict(type='months',items=items,start=len(items)-1))
-LINKS=dict(en=dict(hormuz='https://aa-hormuz.pages.dev/',ports='https://aa-redsea-ports.pages.dev/'),ar=dict(hormuz='https://aa-hormuz.pages.dev/ar/',ports='https://aa-redsea-ports.pages.dev/ar/'))
+LINKS=dict(en=dict(hormuz='https://www.aa.com.tr/ar/p/aa-hormuz',ports='https://www.aa.com.tr/ar/p/aa-redsea-ports'),ar=dict(hormuz='https://www.aa.com.tr/ar/p/aa-ar-hormuz',ports='https://www.aa.com.tr/ar/p/aa-ar-redsea-ports'))
