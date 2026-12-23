@@ -10,4 +10,4 @@ Anadolu interactive 3D explainer. English at `/`, Arabic at `/ar/`. Static site:
 
 Build: `cd src && npm install && python3 build.py`
 
-`embed-en.html` is the code for the AA CMS page. If text below the 3D scene changes, its height changes: make the code again and save it again.
+`embed-en.html` and `embed-ar.html` are the codes for the AA CMS page. If text below the 3D scene changes, its height changes: make the code again and save it again.
